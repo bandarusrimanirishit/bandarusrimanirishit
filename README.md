@@ -4,7 +4,7 @@
 
 ## Professional Summary
 
-I am a dual-degree engineering undergraduate concurrently pursuing a B.Tech in Electronics and Communication Engineering at Mahindra University and a B.Sc in Electronic Systems at the Indian Institute of Technology (IIT) Madras. My technical focus encompasses radio frequency (RF) systems, digital signal processing (DSP), and embedded hardware integration. I specialize in designing decentralized physical systems, developing rigorous signal analysis pipelines, and deploying robust firmware across real-time operating systems. My objective is to engineer high-performance, reliable systems at the intersection of telecommunications, aerospace, and robotics.
+I'm an RF and communications hardware-focused dual-degree undergraduate: B.Tech in Electronics & Communication Engineering at Mahindra University, and B.Sc in Electronic Systems at the Indian Institute of Technology (IIT) Madras. I work across the 5G New Radio (NR) physical layer, Software-Defined Radio (SDR) hardware bring-up, O-RAN radio units, and digital VLSI design, with protocol-stack software as a supporting skill. I'm a Research Intern at the IIT Madras WiSer Lab, and first author on an IEEE publication on phase-interferometry direction-of-arrival estimation. Hands-on with USRP SDR hardware and UHD, Zynq UltraScale+ MPSoC FPGA development in Vivado/Vitis, and DRC/LVS-clean VLSI design in Electric VLSI.
 
 ## Education
 
