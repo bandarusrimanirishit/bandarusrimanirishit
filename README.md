@@ -4,13 +4,13 @@
 
 ## Professional Summary
 
-I'm an RF and communications hardware-focused dual-degree undergraduate: B.Tech in Electronics & Communication Engineering at Mahindra University, and B.Sc in Electronic Systems at the Indian Institute of Technology (IIT) Madras. I work across the 5G New Radio (NR) physical layer, Software-Defined Radio (SDR) hardware bring-up, O-RAN radio units, and digital VLSI design, with protocol-stack software as a supporting skill. I'm a Research Intern at the IIT Madras WiSer Lab, and first author on an IEEE publication on phase-interferometry direction-of-arrival estimation. Hands-on with USRP SDR hardware and UHD, Zynq UltraScale+ MPSoC FPGA development in Vivado/Vitis, and DRC/LVS-clean VLSI design in Electric VLSI.
+I'm an RF and communications hardware-focused dual-degree undergraduate: B.Tech in Electronics & Communication Engineering at Mahindra University, and BS in Electronic Systems at the Indian Institute of Technology (IIT) Madras. I work across the 5G New Radio (NR) physical layer, Software-Defined Radio (SDR) hardware bring-up, O-RAN radio units, and digital VLSI design, with protocol-stack software as a supporting skill. I'm a Research Intern at the IIT Madras WiSer Lab, and first author on an IEEE publication on phase-interferometry direction-of-arrival estimation. Hands-on with USRP SDR hardware and UHD, Zynq UltraScale+ MPSoC FPGA development in Vivado/Vitis, and DRC/LVS-clean VLSI design in Electric VLSI.
 
 ## Education
 
 *   **B.Tech in Electronics & Communication Engineering** 
-    Mahindra University | CGPA: 9.63/10
-*   **B.Sc in Electronic Systems** 
+    Mahindra University | CGPA: 9.69/10
+*   **BS in Electronic Systems** 
     IIT Madras | CGPA: 8.17/10
 
 ## Professional Experience & Research
