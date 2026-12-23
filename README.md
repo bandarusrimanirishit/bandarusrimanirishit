@@ -11,7 +11,7 @@ I'm an RF and communications hardware-focused dual-degree undergraduate: B.Tech 
 *   **B.Tech in Electronics & Communication Engineering** 
     Mahindra University | CGPA: 9.69/10
 *   **BS in Electronic Systems** 
-    IIT Madras | CGPA: 8.17/10
+    IIT Madras | CGPA: 8.21/10
 
 ## Professional Experience & Research
 <!--
